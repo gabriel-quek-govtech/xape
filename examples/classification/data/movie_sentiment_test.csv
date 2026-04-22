@@ -1,0 +1,7 @@
+input,label
+"One of the finest films ever made. Incredible in every way.",positive
+"Exceptional performances. The film left me speechless.",positive
+"A heartfelt and uplifting experience. I loved every moment.",positive
+"Nothing works in this film. Just awful.",negative
+"One of the worst movies ever made. Please avoid.",negative
+"Poor execution and utterly forgettable.",negative

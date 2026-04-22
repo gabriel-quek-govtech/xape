@@ -1,0 +1,11 @@
+input,label
+"The movie was absolutely wonderful, I loved every minute of it.",positive
+"A brilliant performance from the lead actor — deeply moving.",positive
+"Best film I've seen this year. Highly recommend.",positive
+"A masterpiece of storytelling. Left me in tears.",positive
+"Great soundtrack and stunning visuals throughout.",positive
+"Totally boring and a waste of two hours.",negative
+"The plot made no sense and the acting was terrible.",negative
+"I fell asleep halfway through. Nothing happens.",negative
+"Poorly written dialogue and a predictable ending.",negative
+"Disappointing. The trailer was better than the film.",negative

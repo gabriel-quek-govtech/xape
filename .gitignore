@@ -1,0 +1,29 @@
+# Python
+*.pyc
+__pycache__/
+.venv/
+
+# Linting & Type Checking
+.mypy_cache/
+.ruff_cache/
+
+# Testing
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# IDE/Editor
+.claude
+.apd-lock.json
+
+# Environment
+*.env
+
+# Project
+docs/
+AGENT_TASK.md
+
+# macOS
+.DS_Store
